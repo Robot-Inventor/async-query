@@ -22,11 +22,11 @@
     "provenance": true
   },
   "scripts": {
-    "build": "tsc",
+    "build": "tsrs",
     "version": "bun run build && git add .",
     "format": "oxfmt --write .",
     "format:check": "oxfmt --check .",
-    "lint": "oxlint src",
+    "lint": "oxlint --type-check src",
     "ci:version": "changeset version && bun run version",
     "ci:publish": "bun run build && changeset publish"
   },
@@ -37,6 +37,6 @@
     "@robot-inventor/tsconfig-base": "^7.0.0",
     "oxfmt": "^0.82.0",
     "oxlint": "^1.83.0",
-    "typescript": "^7.0.0"
+    "tsrs": "^7.1.0-rc.4"
   }
 }
